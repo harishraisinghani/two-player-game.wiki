@@ -16,27 +16,27 @@ Remember to also seperate your I/O (Input/output) methods from your logic method
 
 **Pseduocode**
 
-initialize player1_score to 0
-initialize player2_score to 0
-initialize player1_lives to 3
-initialize player2_lives to 3
+    initialize player1_score to 0
+    initialize player2_score to 0
+    initialize player1_lives to 3
+    initialize player2_lives to 3
 
-initialize generate_question method to create 2 random numbers to be added between 1 and 20
+    initialize generate_question method to create 2 random numbers to be added between 1 and 20
 
-loop until player1_lives OR player2_lives = 0
-  generate_question
-  present question to player
-  get input from player
-  if verify_answer
-    player_score +1
-    switch player
-  else
-    player_lives -1
-    print scores
-    switch player
+    loop until player1_lives OR player2_lives = 0
+      generate_question
+      present question to player
+      get input from player
+      if verify_answer
+        player_score +1
+        switch player
+      else
+        player_lives -1
+        print scores
+        switch player
 
-print winner
-print scores
+      print winner
+      print scores
 
 **Files**
 
