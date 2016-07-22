@@ -37,3 +37,9 @@ loop until player1_lives OR player2_lives = 0
 
 print winner
 print scores
+
+**Files**
+
+REPL - game interface and I/O methods
+Logic_Methods
+
