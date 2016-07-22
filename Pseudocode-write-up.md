@@ -1,6 +1,6 @@
 Welcome to the two-player-game wiki!
 
-**Game Details**
+`**Game Details**`
 
 Both players start with 3 lives. They lose a life if they mis-answer a question. If a player gets a question wrong, the game should output the new scores for both players, so players know where they stand.
 
